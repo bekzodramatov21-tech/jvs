@@ -1,0 +1,115 @@
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+  }
+
+  .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #333;
+      padding: 10px 20px;
+      color: white;
+  }
+
+  .navbar .logo {
+      font-size: 24px;
+      font-weight: bold;
+  }
+
+  .navbar ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding-right: 30px;
+  }
+
+  .navbar ul li {
+      margin-left: 20px;
+  }
+
+  .navbar ul li a {
+      text-decoration: none;
+      color: white;
+      transition: color 0.3s;
+  }
+
+  .navbar ul li a:hover {
+      color: #ff9900;
+  }
+
+  .logo>img {
+      width: 100px;
+
+
+  }
+
+
+
+  .card {
+      display: flex;
+      border: 2px solid orange;
+      width: 300px;
+      height: 150px;
+      background-color: white;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+  }
+
+  .card img {
+      width: 50%;
+      object-fit: cover;
+      border-right: 3px solid orange;
+      border-radius: 10px 0px 0px 10px;
+  }
+
+  .cardwrapper {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding: 50px;
+  }
+
+  .card-details {
+      width: 50%;
+      background-color: #333;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 10px;
+      border-radius: 0 10px 10px 0;
+  }
+
+  .card-details h3 {
+      margin: 5px 0;
+  }
+
+  .card-details p {
+      margin: 0;
+      font-weight: bold;
+  }
+
+  @media (max-width: 600px) {
+      .navbar ul {
+          flex-direction: column;
+          display: none;
+          width: 100%;
+      }
+
+      .navbar ul.show {
+          display: flex;
+      }
+
+      .navbar .menu-toggle {
+          display: block;
+          cursor: pointer;
+      }
+  }
+
+  .menu-toggle {
+      display: none;
+      font-size: 24px;
+  }
